@@ -1,0 +1,667 @@
+[
+  {
+    "id": "simplefold2",
+    "title": "SimpleFold2: Efficient Biomolecular Co-folding with Transformers",
+    "authors": [
+      "Yuyang Wang*",
+      "Rohit Dilip*",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "arXiv",
+    "venue_full": "arXiv preprint arXiv:2612.08478",
+    "year": 2026,
+    "selected": true,
+    "category": "biomolecular",
+    "thumb": "assets/img/thumbs/2026simplefold2.webp",
+    "tldr": "All-atom biomolecular co-folding built purely with standard transformer blocks and flow matching—11× faster at scale and runnable natively on Apple silicon.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2612.08478",
+      "code": "https://github.com/apple-aiml-research/ml-simplefold",
+      "models": "https://huggingface.co/apple/simplefold2_3b"
+    },
+    "bib_type": "article",
+    "github_repo": "apple-aiml-research/ml-simplefold",
+    "github_stars": 1122,
+    "month": 12
+  },
+  {
+    "id": "simpledesign",
+    "title": "SimpleDesign: A Joint Model for Protein Sequence and Structure Codesign",
+    "authors": [
+      "Jiarui Lu",
+      "Yuyang Wang",
+      "Yizhe Zhang",
+      "Jiatao Gu",
+      "Navdeep Jaitly",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "TMLR",
+    "venue_full": "Transactions on Machine Learning Research (TMLR)",
+    "year": 2026,
+    "selected": true,
+    "category": "biomolecular",
+    "links": {
+      "paper": "https://openreview.net/forum?id=wPfw7GkMns",
+      "arxiv": "https://arxiv.org/abs/2609.03377",
+      "apple": "https://machinelearning.apple.com/research/simpledesign-protein-codesign"
+    },
+    "bib_type": "article",
+    "thumb": "assets/img/thumbs/2026simpledesign.webp",
+    "tldr": "Single-stage Mixture-of-Transformers trained directly in data space for end-to-end joint protein sequence and 3D structure codesign.",
+    "month": 9
+  },
+  {
+    "id": "simplefold",
+    "title": "SimpleFold: Folding Proteins is Simpler than You Think",
+    "authors": [
+      "Yuyang Wang",
+      "Jiarui Lu",
+      "Navdeep Jaitly",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "ICLR",
+    "venue_full": "International Conference on Learning Representations (ICLR)",
+    "year": 2026,
+    "selected": true,
+    "category": "biomolecular",
+    "thumb": "assets/img/thumbs/2026simplefold.webp",
+    "tldr": "First flow-matching protein folding model using only general-purpose transformer blocks, scaling to 3B parameters without triangle updates or pair representations.",
+    "links": {
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3663ae53ec078860bb0b9c6606e092a0-Abstract-Conference.html",
+      "arxiv": "https://arxiv.org/abs/2509.18480",
+      "code": "https://github.com/apple-aiml-research/ml-simplefold/tree/simplefold1",
+      "apple": "https://machinelearning.apple.com/research/simplefold"
+    },
+    "bib_type": "inproceedings",
+    "github_repo": "apple-aiml-research/ml-simplefold",
+    "github_stars": 1122,
+    "month": 4
+  },
+  {
+    "id": "inrflow",
+    "title": "INRFlow: Flow Matching for INRs in Ambient Space",
+    "authors": [
+      "Yuyang Wang",
+      "Anurag Ranjan",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "ICML",
+    "venue_full": "International Conference on Machine Learning (ICML)",
+    "year": 2025,
+    "selected": true,
+    "category": "ml_methods",
+    "thumb": "assets/img/thumbs/2025inrflow.webp",
+    "tldr": "Domain-agnostic flow matching transformers operating directly in ambient coordinate space across images, 3D point clouds, and protein structures.",
+    "links": {
+      "paper": "https://proceedings.mlr.press/v267/wang25cl.html",
+      "arxiv": "https://arxiv.org/abs/2412.03791",
+      "code": "https://github.com/apple-aiml-research/ml-inrflow",
+      "apple": "https://machinelearning.apple.com/research/flow-matching"
+    },
+    "bib_type": "inproceedings",
+    "github_repo": "apple-aiml-research/ml-inrflow",
+    "github_stars": 76,
+    "month": 7
+  },
+  {
+    "id": "dart",
+    "title": "DART: Denoising Autoregressive Transformer for Scalable Text-to-Image Generation",
+    "authors": [
+      "Jiatao Gu",
+      "Yuyang Wang",
+      "Yizhe Zhang",
+      "Qihang Zhang",
+      "Dinghuai Zhang",
+      "Navdeep Jaitly",
+      "Joshua M. Susskind",
+      "Shuangfei Zhai"
+    ],
+    "venue": "ICLR",
+    "venue_full": "International Conference on Learning Representations (ICLR)",
+    "year": 2025,
+    "selected": true,
+    "category": "ml_methods",
+    "links": {
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ebd8a977883fd8d5bccf9575e873ce75-Abstract-Conference.html",
+      "arxiv": "https://arxiv.org/abs/2410.08159",
+      "apple": "https://machinelearning.apple.com/research/dart-denoising-autoregressive-transformer"
+    },
+    "bib_type": "inproceedings",
+    "thumb": "assets/img/thumbs/2025dart.webp",
+    "tldr": "Unifies autoregressive modeling and non-Markovian diffusion in a standard transformer without image quantization for scalable text-to-image synthesis.",
+    "month": 5
+  },
+  {
+    "id": "mcf",
+    "title": "Swallowing the Bitter Pill: Simplified Scalable Conformer Generation",
+    "authors": [
+      "Yuyang Wang",
+      "Ahmed A. Elhag",
+      "Navdeep Jaitly",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "ICML",
+    "venue_full": "International Conference on Machine Learning (ICML)",
+    "year": 2024,
+    "selected": true,
+    "category": "biomolecular",
+    "thumb": "assets/img/thumbs/2024mcf.webp",
+    "tldr": "Molecular Conformer Fields (MCF): scaling diffusion models directly on 3D atomic coordinates without torsional heuristics or equivariant layers.",
+    "links": {
+      "paper": "https://proceedings.mlr.press/v235/wang24q.html",
+      "arxiv": "https://arxiv.org/abs/2311.17932",
+      "code": "https://github.com/apple-aiml-research/ml-mcf",
+      "apple": "https://machinelearning.apple.com/research/swallowing-the-bitter-pill"
+    },
+    "bib_type": "inproceedings",
+    "github_repo": "apple-aiml-research/ml-mcf",
+    "github_stars": 43,
+    "month": 7
+  },
+  {
+    "id": "molclr",
+    "title": "Molecular Contrastive Learning of Representations via Graph Neural Networks",
+    "authors": [
+      "Yuyang Wang",
+      "Jianren Wang",
+      "Zhonglin Cao",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Nature Machine Intelligence",
+    "venue_full": "Nature Machine Intelligence",
+    "year": 2022,
+    "selected": true,
+    "category": "molecular_rep",
+    "thumb": "assets/img/thumbs/2022molclr.webp",
+    "tldr": "MolCLR: self-supervised contrastive pre-training of GNNs over 10M unlabeled molecules via atom masking, bond deletion, and subgraph removal.",
+    "links": {
+      "paper": "https://www.nature.com/articles/s42256-022-00447-x",
+      "arxiv": "https://arxiv.org/abs/2102.10056",
+      "code": "https://github.com/yuyangw/MolCLR",
+      "press": "https://techxplore.com/news/2022-03-machine-smarter-drug-discovery.html"
+    },
+    "bib_type": "article",
+    "github_repo": "yuyangw/MolCLR",
+    "github_stars": 328
+  },
+  {
+    "id": "starflow",
+    "title": "STARFlow: Scaling Latent Normalizing Flows for High-Resolution Image Synthesis",
+    "authors": [
+      "Jiatao Gu",
+      "Tianrong Chen",
+      "David Berthelot",
+      "Huangjie Zheng",
+      "Yuyang Wang",
+      "Ruixiang Zhang",
+      "Laurent Dinh",
+      "Miguel Ángel Bautista",
+      "Joshua M. Susskind",
+      "Shuangfei Zhai"
+    ],
+    "venue": "NeurIPS",
+    "venue_full": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "year": 2025,
+    "honor": "Spotlight",
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/af076c3bdbf935b81d808e37c5ede463-Abstract-Conference.html",
+      "arxiv": "https://arxiv.org/abs/2506.06276",
+      "code": "https://github.com/apple-aiml-research/ml-starflow",
+      "models": "https://huggingface.co/apple/starflow",
+      "apple": "https://machinelearning.apple.com/research/starflow"
+    },
+    "bib_type": "inproceedings",
+    "github_repo": "apple-aiml-research/ml-starflow",
+    "github_stars": 593,
+    "month": 12
+  },
+  {
+    "id": "decoding-looped-transformers",
+    "title": "Decoding Looped Transformers Better for (Almost) Free",
+    "authors": [
+      "Weihao Liu",
+      "Huangjie Zheng",
+      "Tianrong Chen",
+      "Rohit Dilip",
+      "Richard He Bai",
+      "Yizhu Jiao",
+      "Yuyang Wang",
+      "Ruixiang Zhang"
+    ],
+    "venue": "arXiv",
+    "venue_full": "arXiv preprint arXiv:2610.02185",
+    "year": 2026,
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2610.02185"
+    },
+    "bib_type": "article",
+    "month": 10
+  },
+  {
+    "id": "language-flow",
+    "title": "How to Guide Your Language Flow",
+    "authors": [
+      "Rohit Dilip",
+      "Tianrong Chen",
+      "Yuyang Wang",
+      "David Van Valen",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "arXiv",
+    "venue_full": "arXiv preprint arXiv:2609.19356",
+    "year": 2026,
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.19356",
+      "apple": "https://machinelearning.apple.com/research/guide-language-flow"
+    },
+    "bib_type": "article",
+    "month": 9
+  },
+  {
+    "id": "starflow2",
+    "title": "STARFlow2: Bridging Language Models and Normalizing Flows for Unified Multimodal Generation",
+    "authors": [
+      "Ying Shen",
+      "Tianrong Chen",
+      "Yuan Gao",
+      "Yizhe Zhang",
+      "Yuyang Wang",
+      "Miguel Ángel Bautista",
+      "Shuangfei Zhai",
+      "Joshua M. Susskind",
+      "Jiatao Gu"
+    ],
+    "venue": "arXiv",
+    "venue_full": "arXiv preprint arXiv:2605.08029",
+    "year": 2026,
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.08029",
+      "apple": "https://machinelearning.apple.com/research/starflow2-multimodal-generation"
+    },
+    "bib_type": "article",
+    "month": 5
+  },
+  {
+    "id": "starflow-v",
+    "title": "STARFlow-V: End-to-End Video Generative Modeling with Autoregressive Normalizing Flows",
+    "authors": [
+      "Jiatao Gu",
+      "Ying Shen",
+      "Tianrong Chen",
+      "Laurent Dinh",
+      "Yuyang Wang",
+      "Miguel Ángel Bautista",
+      "David Berthelot",
+      "Joshua M. Susskind",
+      "Shuangfei Zhai"
+    ],
+    "venue": "CVPR",
+    "venue_full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2026,
+    "honor": "Highlight",
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2511.20462",
+      "code": "https://github.com/apple-aiml-research/ml-starflow",
+      "project": "https://starflow-v.github.io",
+      "apple": "https://machinelearning.apple.com/research/starflow-v-video-modeling"
+    },
+    "bib_type": "inproceedings",
+    "github_repo": "apple-aiml-research/ml-starflow",
+    "github_stars": 593,
+    "month": 6
+  },
+  {
+    "id": "shape-tokenization",
+    "title": "3D Shape Tokenization via Latent Flow Matching",
+    "authors": [
+      "Jen-Hao Rick Chang",
+      "Yuyang Wang",
+      "Miguel Ángel Bautista",
+      "Jiatao Gu",
+      "Xiaoming Zhao",
+      "Joshua M. Susskind",
+      "Oncel Tuzel"
+    ],
+    "venue": "arXiv",
+    "venue_full": "arXiv preprint arXiv:2412.15618",
+    "year": 2024,
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2412.15618",
+      "apple": "https://machinelearning.apple.com/research/3d-shape-tokenization"
+    },
+    "bib_type": "article",
+    "month": 12
+  },
+  {
+    "id": "mdf",
+    "title": "Manifold Diffusion Fields",
+    "authors": [
+      "Ahmed A. Elhag",
+      "Yuyang Wang",
+      "Joshua M. Susskind",
+      "Miguel Ángel Bautista"
+    ],
+    "venue": "ICLR",
+    "venue_full": "International Conference on Learning Representations (ICLR)",
+    "year": 2024,
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "paper": "https://openreview.net/forum?id=BZtEthuXRF",
+      "arxiv": "https://arxiv.org/abs/2305.15586",
+      "apple": "https://machinelearning.apple.com/research/diffusion-fields"
+    },
+    "bib_type": "inproceedings",
+    "month": 5
+  },
+  {
+    "id": "denoise-pretraining",
+    "title": "Denoise Pretraining on Nonequilibrium Molecules for Accurate and Transferable Neural Potentials",
+    "authors": [
+      "Yuyang Wang",
+      "Changwen Xu",
+      "Zijie Li",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Journal of Chemical Theory and Computation",
+    "venue_full": "Journal of Chemical Theory and Computation",
+    "year": 2023,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://pubs.acs.org/doi/10.1021/acs.jctc.3c00289",
+      "arxiv": "https://arxiv.org/abs/2303.02216",
+      "code": "https://github.com/yuyangw/Denoise-Pretrain-ML-Potential"
+    },
+    "bib_type": "article",
+    "github_repo": "yuyangw/Denoise-Pretrain-ML-Potential",
+    "github_stars": 14
+  },
+  {
+    "id": "ion-concentration",
+    "title": "Neural Network Predicts Ion Concentration Profiles under Nanoconfinement",
+    "authors": [
+      "Zhonglin Cao",
+      "Yuyang Wang",
+      "Cooper Lorsung",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Journal of Chemical Physics",
+    "venue_full": "The Journal of Chemical Physics",
+    "year": 2023,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://pubs.aip.org/aip/jcp/article-abstract/159/9/094702/2908717/Neural-network-predicts-ion-concentration-profiles",
+      "arxiv": "https://arxiv.org/abs/2304.04896",
+      "code": "https://github.com/zcao0420/IonNet"
+    },
+    "bib_type": "article",
+    "github_repo": "zcao0420/IonNet",
+    "github_stars": 3
+  },
+  {
+    "id": "transpolymer",
+    "title": "TransPolymer: A Transformer-based Language Model for Polymer Property Predictions",
+    "authors": [
+      "Changwen Xu",
+      "Yuyang Wang",
+      "Amir Barati Farimani"
+    ],
+    "venue": "npj Computational Materials",
+    "venue_full": "npj Computational Materials",
+    "year": 2023,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://www.nature.com/articles/s41524-023-01016-5",
+      "arxiv": "https://arxiv.org/abs/2209.01307",
+      "code": "https://github.com/ChangwenXu98/TransPolymer"
+    },
+    "bib_type": "article",
+    "github_repo": "ChangwenXu98/TransPolymer",
+    "github_stars": 98
+  },
+  {
+    "id": "moformer",
+    "title": "MOFormer: Self-Supervised Transformer Model for Metal–Organic Framework Property Prediction",
+    "authors": [
+      "Zhonglin Cao",
+      "Rishikesh Magar",
+      "Yuyang Wang",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Journal of the American Chemical Society",
+    "venue_full": "Journal of the American Chemical Society",
+    "year": 2023,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://pubs.acs.org/doi/10.1021/jacs.2c11420",
+      "arxiv": "https://arxiv.org/abs/2210.14188",
+      "code": "https://github.com/zcao0420/MOFormer"
+    },
+    "bib_type": "article",
+    "github_repo": "zcao0420/MOFormer",
+    "github_stars": 66
+  },
+  {
+    "id": "gnn-molecules",
+    "title": "Graph Neural Networks for Molecules",
+    "authors": [
+      "Yuyang Wang",
+      "Zijie Li",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Machine Learning in Molecular Sciences (Springer, Book Chapter)",
+    "venue_full": "Machine Learning in Molecular Sciences, Springer Nature",
+    "year": 2023,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://link.springer.com/chapter/10.1007/978-3-031-37196-7_2",
+      "arxiv": "https://arxiv.org/abs/2209.05582"
+    },
+    "bib_type": "incollection"
+  },
+  {
+    "id": "co2-ionic-liquids",
+    "title": "Predicting CO₂ Absorption in Ionic Liquids with Molecular Descriptors and Explainable Graph Neural Networks",
+    "authors": [
+      "Yue Jian",
+      "Yuyang Wang",
+      "Amir Barati Farimani"
+    ],
+    "venue": "ACS Sustainable Chemistry & Engineering",
+    "venue_full": "ACS Sustainable Chemistry & Engineering",
+    "year": 2022,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://pubs.acs.org/doi/full/10.1021/acssuschemeng.2c05985",
+      "arxiv": "https://arxiv.org/abs/2210.01120",
+      "code": "https://github.com/ftyuejian/Predicting-CO2-Absorption-in-Ionic-Liquid-with-Molecular-Descriptors-and-Explainable-GNN"
+    },
+    "bib_type": "article",
+    "github_repo": "ftyuejian/Predicting-CO2-Absorption-in-Ionic-Liquid-with-Molecular-Descriptors-and-Explainable-GNN",
+    "github_stars": 21
+  },
+  {
+    "id": "crystal-twins",
+    "title": "Crystal Twins: Self-Supervised Learning for Crystalline Material Property Prediction",
+    "authors": [
+      "Rishikesh Magar",
+      "Yuyang Wang",
+      "Amir Barati Farimani"
+    ],
+    "venue": "npj Computational Materials",
+    "venue_full": "npj Computational Materials",
+    "year": 2022,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://www.nature.com/articles/s41524-022-00921-5",
+      "arxiv": "https://arxiv.org/abs/2205.01893",
+      "code": "https://github.com/RishikeshMagar/Crystal-Twins"
+    },
+    "bib_type": "article",
+    "github_repo": "RishikeshMagar/Crystal-Twins",
+    "github_stars": 20
+  },
+  {
+    "id": "imolclr",
+    "title": "Improving Molecular Contrastive Learning via Faulty Negative Mitigation and Decomposed Fragment Contrast",
+    "authors": [
+      "Yuyang Wang",
+      "Rishikesh Magar",
+      "Chen Liang",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Journal of Chemical Information and Modeling",
+    "venue_full": "Journal of Chemical Information and Modeling",
+    "year": 2022,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://pubs.acs.org/doi/full/10.1021/acs.jcim.2c00495",
+      "arxiv": "https://arxiv.org/abs/2202.09346",
+      "code": "https://github.com/yuyangw/iMolCLR"
+    },
+    "bib_type": "article",
+    "github_repo": "yuyangw/iMolCLR",
+    "github_stars": 19
+  },
+  {
+    "id": "gpcr",
+    "title": "Prediction of GPCR Activity using Machine Learning",
+    "authors": [
+      "Prakarsh Yadav",
+      "Parisa Mollaei",
+      "Zhonglin Cao",
+      "Yuyang Wang",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Computational and Structural Biotechnology Journal",
+    "venue_full": "Computational and Structural Biotechnology Journal",
+    "year": 2022,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://www.sciencedirect.com/science/article/pii/S2001037022001726"
+    },
+    "bib_type": "article"
+  },
+  {
+    "id": "auglichem",
+    "title": "AugLiChem: Data Augmentation Library of Chemical Structures for Machine Learning",
+    "authors": [
+      "Rishikesh Magar*",
+      "Yuyang Wang*",
+      "Cooper Lorsung*",
+      "Chen Liang",
+      "Hariharan Ramasubramanian",
+      "Peiyuan Li",
+      "Amir Barati Farimani"
+    ],
+    "venue": "Machine Learning: Science and Technology",
+    "venue_full": "Machine Learning: Science and Technology",
+    "year": 2022,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://iopscience.iop.org/article/10.1088/2632-2153/ac9c84",
+      "arxiv": "https://arxiv.org/abs/2111.15112",
+      "code": "https://github.com/BaratiLab/AugLiChem"
+    },
+    "bib_type": "article",
+    "github_repo": "BaratiLab/AugLiChem",
+    "github_stars": 24
+  },
+  {
+    "id": "catgym",
+    "title": "Deep Reinforcement Learning for Predicting Kinetic Pathways to Surface Reconstruction in a Ternary Alloy",
+    "authors": [
+      "Junwoong Yoon",
+      "Zhonglin Cao",
+      "Rajesh K. Raju",
+      "Yuyang Wang",
+      "Robert Burnley",
+      "Andrew J. Gellman",
+      "Amir Barati Farimani",
+      "Zachary W. Ulissi"
+    ],
+    "venue": "Machine Learning: Science and Technology",
+    "venue_full": "Machine Learning: Science and Technology",
+    "year": 2021,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://iopscience.iop.org/article/10.1088/2632-2153/ac191c",
+      "code": "https://github.com/ulissigroup/catgym",
+      "press": "https://www.marktechpost.com/2021/10/03/cmu-researchers-introduce-catgym-a-deep-reinforcement-learning-drl-environment-for-predicting-kinetic-pathways-to-surface-reconstruction-in-a-ternary-alloy/"
+    },
+    "bib_type": "article",
+    "github_repo": "ulissigroup/catgym",
+    "github_stars": 13
+  },
+  {
+    "id": "graphene-desalination",
+    "title": "Efficient Water Desalination with Graphene Nanopores Obtained using Artificial Intelligence",
+    "authors": [
+      "Yuyang Wang*",
+      "Zhonglin Cao*",
+      "Amir Barati Farimani"
+    ],
+    "venue": "npj 2D Materials and Applications",
+    "venue_full": "npj 2D Materials and Applications",
+    "year": 2021,
+    "selected": false,
+    "category": "molecular_rep",
+    "links": {
+      "paper": "https://www.nature.com/articles/s41699-021-00246-9",
+      "arxiv": "https://arxiv.org/abs/2101.07399",
+      "code": "https://github.com/BaratiLab/Graphene-RL",
+      "press": "https://engineering.cmu.edu/news-events/news/2021/10/20-ai-desalination.html"
+    },
+    "bib_type": "article",
+    "github_repo": "BaratiLab/Graphene-RL",
+    "github_stars": 9
+  },
+  {
+    "id": "aril",
+    "title": "Adversarially Robust Imitation Learning",
+    "authors": [
+      "Jianren Wang",
+      "Ziwen Zhuang",
+      "Yuyang Wang",
+      "Hang Zhao"
+    ],
+    "venue": "CoRL",
+    "venue_full": "Conference on Robot Learning (CoRL)",
+    "year": 2021,
+    "selected": false,
+    "category": "ml_methods",
+    "links": {
+      "paper": "https://openreview.net/forum?id=9aVCUv3nKBg"
+    },
+    "bib_type": "inproceedings"
+  }
+]

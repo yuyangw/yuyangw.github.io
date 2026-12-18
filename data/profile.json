@@ -1,0 +1,36 @@
+{
+  "name": "Yuyang Wang",
+  "role": "AI Researcher · Apple Machine Learning Research (MLR)",
+  "site_url": "https://yuyangw.github.io",
+  "email": "yuyangw.ai@gmail.com",
+  "description": "Yuyang Wang is an AI Researcher at Apple Machine Learning Research (MLR), working on generative modeling for biology and scalable general-purpose generative models.",
+  "og_image": "assets/img/me.jpg",
+  "portrait": "assets/img/me.webp",
+  "portrait_fallback": "assets/img/me.jpg",
+  "bio": [
+    "I am a researcher at [Apple Machine Learning Research (MLR)](https://machinelearning.apple.com/), focusing on generative modeling: building simplified, scalable models for protein folding and design as well as general-purpose scalable generative models. My research aims to minimize domain-specific inductive biases in architectures and training objectives so models benefit directly from scaling model size, data, and test-time compute.",
+    "Before joining Apple, I completed my Ph.D. at [Carnegie Mellon University](https://www.cmu.edu/), developing self-supervised pre-training methods for generalizable molecular representations."
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "href": "mailto:yuyangw.ai@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "Google Scholar",
+      "href": "https://scholar.google.com/citations?user=6eWGKEsAAAAJ&hl=en",
+      "icon": "scholar"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/yuyangw",
+      "icon": "github"
+    },
+    {
+      "label": "X",
+      "href": "https://x.com/YuyangW95",
+      "icon": "x"
+    }
+  ]
+}
