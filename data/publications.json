@@ -8,9 +8,9 @@
       "Joshua M. Susskind",
       "Miguel Ángel Bautista"
     ],
-    "venue": "arXiv",
-    "venue_full": "arXiv preprint arXiv:2612.08478",
-    "year": 2026,
+    "venue": "ICLR",
+    "venue_full": "International Conference on Learning Representations (ICLR)",
+    "year": 2027,
     "selected": true,
     "category": "biomolecular",
     "thumb": "assets/img/thumbs/2026simplefold2.webp",
@@ -20,7 +20,7 @@
       "code": "https://github.com/apple-aiml-research/ml-simplefold",
       "models": "https://huggingface.co/apple/simplefold2_3b"
     },
-    "bib_type": "article",
+    "bib_type": "inproceedings",
     "github_repo": "apple-aiml-research/ml-simplefold",
     "github_stars": 1122,
     "month": 12
